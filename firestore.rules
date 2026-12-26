@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Каждый пользователь видит и изменяет только свою ветку users/{uid}.
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    match /users/{uid}/data/{key} {
+      allow read, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && key.matches('^studentos-[a-z0-9-]{1,60}$')
+        && request.resource.data.keys().hasOnly(['value', 'updatedAt'])
+        && request.resource.data.value is string
+        && request.resource.data.value.size() <= 1000000
+        && request.resource.data.updatedAt == request.time;
+    }
+    // Всё остальное запрещено по умолчанию.
+  }
+}
