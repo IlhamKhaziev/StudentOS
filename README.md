@@ -22,7 +22,6 @@
 | **Файлы и заметки** | <img width="1366" height="720" alt="Снимок экрана 2026-12-26 175815" src="https://github.com/user-attachments/assets/b4ab4812-7c18-4f0f-8b1b-74774188822a" />
 | **Финансы и курсы валют** | <img width="1366" height="720" alt="Снимок экрана 2026-12-26 175828" src="https://github.com/user-attachments/assets/98edf568-d025-47ab-9718-df59d3224911" />
 | **Карьера и резюме** | <img width="1366" height="720" alt="Снимок экрана 2026-12-26 175837" src="https://github.com/user-attachments/assets/fd982e50-6f1c-4665-a429-b936664e77df" />
- |
 
 ---
 
