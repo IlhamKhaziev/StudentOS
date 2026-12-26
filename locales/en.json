@@ -1,0 +1,1499 @@
+{
+  "app": {
+    "name": "StudentOS",
+    "tagline": "A single workspace for students"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "dashboard": "Dashboard",
+    "study": "Study & Productivity",
+    "files": "Files & Notes",
+    "finance": "Finance",
+    "career": "Career & Portfolio",
+    "open": "Open menu",
+    "close": "Close menu",
+    "collapse": "Collapse menu",
+    "expand": "Expand menu"
+  },
+  "header": {
+    "search": "Search StudentOS",
+    "language": "Interface language"
+  },
+  "theme": {
+    "light": "Light theme",
+    "dark": "Dark theme",
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme"
+  },
+  "languages": {
+    "ru": "Русский",
+    "kz": "Қазақша",
+    "en": "English"
+  },
+  "common": {
+    "loading": "Loading…",
+    "upcoming": "Coming to this module",
+    "monthsShort": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "weekdaysShort": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "dateShort": "{{month}} {{day}}"
+  },
+  "status": {
+    "title": "Stage in development",
+    "badge": "Stage 1 · Foundation",
+    "text": "The shell, navigation, themes and languages already work. This module's features will be added in the next stages."
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "description": "An error occurred in this section. Other modules and navigation keep working.",
+    "reload": "Reload module"
+  },
+  "modules": {
+    "dashboard": {
+      "title": "Control center",
+      "description": "An overview of every module: upcoming deadlines, daily budget and recent files in one place.",
+      "features": [
+        "Widgets: deadlines, daily limit, recent files",
+        "Quick actions for frequent tasks",
+        "Global search across the whole app (Ctrl + K)",
+        "Notification center"
+      ]
+    },
+    "study": {
+      "title": "Study & Productivity",
+      "description": "Plan tasks and study time, track your grades and stay focused.",
+      "features": [
+        "Drag-and-drop Kanban task board",
+        "Calendar and class schedule",
+        "Pomodoro timer with time tracking",
+        "GPA calculator and required exam score"
+      ]
+    },
+    "files": {
+      "title": "File hub & Notes",
+      "description": "All study materials and notes in one structure: semester, subject, type.",
+      "features": [
+        "Folders: Semester → Subject → Type",
+        "Uploads with file type and size validation",
+        "PDF and image preview",
+        "Trash with restore and a notes editor"
+      ]
+    },
+    "finance": {
+      "title": "Finance",
+      "description": "Keep track of income and expenses, your safe daily limit and savings goals.",
+      "features": [
+        "Income and expense tracking by category",
+        "Safe daily spending limit",
+        "Subscription tracker and savings goals",
+        "Charts and CSV / Excel export"
+      ]
+    },
+    "career": {
+      "title": "Career & Portfolio",
+      "description": "Build your resume, track internship applications and showcase study projects.",
+      "features": [
+        "Resume builder with live preview",
+        "Export resume to PDF",
+        "Internship application tracker",
+        "Move study projects into your resume in one click"
+      ]
+    }
+  },
+  "study": {
+    "title": "Study & Productivity",
+    "subtitle": "Tasks, focus sessions and grades — everything for studying in one place.",
+    "tabs": {
+      "label": "Module sections",
+      "kanban": "Kanban",
+      "pomodoro": "Pomodoro",
+      "gpa": "GPA",
+      "schedule": "Schedule"
+    },
+    "common": {
+      "minShort": "{{value}} min",
+      "hourShort": "{{value}} h",
+      "cancel": "Cancel",
+      "save": "Save",
+      "edit": "Edit",
+      "close": "Close",
+      "delete": "Delete"
+    },
+    "priority": {
+      "label": "Priority",
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "status": {
+      "todo": "To do",
+      "inProgress": "In progress",
+      "done": "Done"
+    },
+    "kanban": {
+      "addTask": "New task",
+      "searchPlaceholder": "Search by title",
+      "subjectFilter": "Filter by subject",
+      "priorityFilter": "Filter by priority",
+      "allSubjects": "All subjects",
+      "allPriorities": "All priorities",
+      "noResults": "Nothing found. Try changing your search.",
+      "resetFilters": "Reset filters",
+      "emptyColumn": "Drop a task here",
+      "overdue": "overdue",
+      "inPortfolio": "In portfolio",
+      "addToPortfolio": "Add to portfolio",
+      "removeFromPortfolio": "Remove from portfolio",
+      "subtasksProgress": "{{done}}/{{total}}",
+      "moreSubtasks": "{{value}} more subtasks",
+      "dragHandle": "Drag task",
+      "draggableTask": "draggable task",
+      "dndInstructions": "To pick up a task, press Space. Use the arrow keys to move it, Space to drop, Esc to cancel.",
+      "announce": {
+        "pickedUp": "Picked up task “{{title}}”.",
+        "movedTo": "Task “{{title}}” is over the “{{column}}” column.",
+        "dropped": "Task “{{title}}” was moved to the “{{column}}” column.",
+        "cancelled": "Moving task “{{title}}” was cancelled."
+      }
+    },
+    "modal": {
+      "createTitle": "New task",
+      "editTitle": "Edit task",
+      "fieldTitle": "Title",
+      "titlePlaceholder": "E.g. Prepare a report",
+      "titleRequired": "Please enter a task title",
+      "description": "Description",
+      "descriptionPlaceholder": "What to do, links, notes…",
+      "subject": "Subject",
+      "noSubject": "No subject",
+      "newSubject": "New subject",
+      "newSubjectPlaceholder": "Subject name",
+      "deadline": "Deadline",
+      "status": "Column",
+      "subtasks": "Subtask checklist",
+      "subtaskPlaceholder": "Add a subtask and press Enter",
+      "addSubtask": "Add subtask",
+      "removeSubtask": "Remove subtask",
+      "deleteTask": "Delete task",
+      "confirmDelete": "Yes, delete",
+      "note": "Note"
+    },
+    "pomodoro": {
+      "modeLabel": "Timer mode",
+      "modes": {
+        "focus": "Focus",
+        "short": "Short break",
+        "long": "Long break"
+      },
+      "start": "Start",
+      "pause": "Pause",
+      "resume": "Resume",
+      "reset": "Reset",
+      "linkedTask": "Current task",
+      "noTask": "Not linked to a task",
+      "settings": "Duration & sound",
+      "minutesHint": "Duration is set in minutes (1–180).",
+      "lockedHint": "Reset the timer to change durations.",
+      "sound": "Sound alert",
+      "testSound": "Test sound",
+      "stats": "Statistics",
+      "today": "Today",
+      "week": "This week",
+      "sessions": "focus sessions",
+      "weekChart": "Focus minutes by weekday",
+      "noSessions": "Completed focus sessions will appear here.",
+      "finishedFocus": "Focus session complete. Great work!",
+      "finishedBreak": "Break is over. Time to get back to it.",
+      "nextUp": "Up next: {{mode}}"
+    },
+    "gpa": {
+      "title": "GPA calculator",
+      "subtitle": "GPA is weighted by credits (4.0 scale).",
+      "inputMode": "Grade format",
+      "mode": {
+        "percent": "Percent",
+        "letter": "Letter"
+      },
+      "gpa": "GPA",
+      "totalCredits": "Credits",
+      "coursesCounted": "Courses counted",
+      "course": "Course",
+      "coursePlaceholder": "Course {{value}}",
+      "credits": "Credits",
+      "percent": "Score, %",
+      "letter": "Grade",
+      "result": "Result",
+      "addCourse": "Add course",
+      "removeCourse": "Remove course",
+      "clear": "Clear table",
+      "empty": "Add courses to calculate your GPA.",
+      "scale": "Grade conversion scale",
+      "semester": "Semester",
+      "allSemesters": "All semesters",
+      "semesterN": "Semester {{value}}",
+      "semesterGpa": "Semester GPA",
+      "cumulative": "Cumulative GPA",
+      "parts": {
+        "toggle": "Scores",
+        "component": "Component",
+        "score": "Score, %",
+        "weight": "Weight, %",
+        "weightOf": "Weight: {{value}}",
+        "lab": "Practice / labs",
+        "rk1": "Midterm 1",
+        "rk2": "Midterm 2",
+        "exam": "Exam",
+        "weightSum": "Total weight: {{value}}%",
+        "normalized": "the total is scaled to the weight sum",
+        "partial": "* Not all components are filled: this is a partial total and the course is not counted in GPA.",
+        "off": "Back to entering the grade manually"
+      }
+    },
+    "exam": {
+      "title": "Exam calculator",
+      "subtitle": "Final grade = Midterm 1 ({{rk1}}%) + Midterm 2 ({{rk2}}%) + exam ({{exam}}%).",
+      "rk1": "Midterm 1 ({{value}}%), score",
+      "rk2": "Midterm 2 ({{value}}%), score",
+      "target": "Target final grade, %",
+      "presets": "Quick pick",
+      "rangeError": "Enter a number from 0 to 100",
+      "fillIn": "Enter both midterm scores and your target grade to see the result.",
+      "needed": "Minimum score needed on the exam:",
+      "guaranteed": "Already guaranteed: even with 0% on the exam, your final grade will be at least {{target}}%.",
+      "impossible": "Not reachable: even with 100% on the exam, the maximum is {{max}}%.",
+      "hard": "This takes a very high score — plan your preparation early.",
+      "byGrade": "Exam score needed for each grade",
+      "disclaimer": "This is an estimate. Many universities require a minimum score on the exam itself — check your university's rules."
+    },
+    "demo": {
+      "subject1": "Mathematics",
+      "subject2": "Programming",
+      "subject3": "English",
+      "task1": {
+        "title": "Solve the calculus quiz",
+        "description": "Limits and derivatives: problems from the workbook, variant 4.",
+        "sub1": "Review the theory",
+        "sub2": "Solve problems 1–10",
+        "sub3": "Check the answers"
+      },
+      "task2": {
+        "title": "Build a project: web app",
+        "description": "A React study project: interface and data persistence.",
+        "sub1": "Plan the structure",
+        "sub2": "Build the interface",
+        "sub3": "Write the README"
+      },
+      "task3": {
+        "title": "English essay",
+        "description": "A 500-word essay on the course topic.",
+        "sub1": "Write an outline",
+        "sub2": "Send it to the teacher"
+      }
+    },
+    "schedule": {
+      "createTitle": "New class",
+      "editTitle": "Edit class",
+      "subject": "Subject",
+      "day": "Weekday",
+      "type": "Class type",
+      "start": "Start",
+      "end": "End",
+      "room": "Room",
+      "roomShort": "room {{value}}",
+      "teacher": "Teacher",
+      "weeks": "Weeks",
+      "weekMode": {
+        "both": "Every week",
+        "1": "Week 1 only (numerator)",
+        "2": "Week 2 only (denominator)"
+      },
+      "error": {
+        "subject": "Enter a subject.",
+        "time": "Check the time: the end must be after the start."
+      },
+      "days": {
+        "1": "Monday",
+        "2": "Tuesday",
+        "3": "Wednesday",
+        "4": "Thursday",
+        "5": "Friday",
+        "6": "Saturday",
+        "7": "Sunday"
+      },
+      "types": {
+        "lecture": "Lecture",
+        "practice": "Practice",
+        "lab": "Lab",
+        "seminar": "Seminar",
+        "other": "Other"
+      },
+      "weekSwitch": "Week",
+      "week1": "Week 1 (numerator)",
+      "week2": "Week 2 (denominator)",
+      "current": "now",
+      "nowWeek": "Current week: {{value}}",
+      "swap": "Swap weeks",
+      "add": "Add class",
+      "next": "Next class: {{subject}} — {{day}}, {{time}}",
+      "todayWord": "today",
+      "empty": "The schedule is empty. Add classes and mark which weeks they run.",
+      "free": "No classes",
+      "task": "Task",
+      "note": "Note",
+      "subjectTasks": "To subject"
+    }
+  },
+  "finance": {
+    "title": "Finance",
+    "subtitle": "Income, expenses, goals and subscriptions — with a safe daily limit.",
+    "tabs": {
+      "label": "Module sections",
+      "overview": "Overview & transactions",
+      "analytics": "Budget & analytics",
+      "goals": "Savings goals",
+      "subscriptions": "Subscriptions",
+      "income": "Income"
+    },
+    "settings": {
+      "title": "Finance settings",
+      "currency": "Currency",
+      "currencyHint": "Main storage currency. Changing it does not recalculate amounts; to view in another currency use “Also show in” in the rates block.",
+      "openingBalance": "Opening balance",
+      "openingBalanceHint": "How much money you had before your first recorded transaction."
+    },
+    "summary": {
+      "balance": "Balance",
+      "income": "Income",
+      "expense": "Expenses",
+      "thisMonth": "this month"
+    },
+    "limit": {
+      "title": "Safe daily limit",
+      "perDay": "per day",
+      "formula": "({{balance}} − payments {{upcoming}}) ÷ {{days}} days left in the month",
+      "negative": "Mandatory payments exceed your balance. Cut spending or top up your balance.",
+      "formulaIncome": "({{balance}} + expected income {{income}} − payments {{upcoming}}) ÷ {{days}} days left in the month"
+    },
+    "types": {
+      "income": "Income",
+      "expense": "Expense"
+    },
+    "categories": {
+      "food": "Food",
+      "transport": "Transport",
+      "housing": "Housing",
+      "study": "Study",
+      "entertainment": "Entertainment",
+      "health": "Health",
+      "subscriptions": "Subscriptions",
+      "shopping": "Shopping",
+      "savings": "Savings",
+      "otherExpense": "Other expenses",
+      "scholarship": "Scholarship",
+      "parttime": "Part-time job",
+      "support": "Family support",
+      "otherIncome": "Other income"
+    },
+    "common": {
+      "delete": "Delete",
+      "confirmDelete": "Yes, delete"
+    },
+    "transactions": {
+      "add": "Add transaction",
+      "searchPlaceholder": "Search by comment",
+      "monthFilter": "Month",
+      "allMonths": "All months",
+      "typeFilter": "Transaction type",
+      "allTypes": "All types",
+      "categoryFilter": "Category",
+      "allCategories": "All categories",
+      "export": "Download statement (CSV)",
+      "exportHint": "The file includes transactions matching the current filters",
+      "noResults": "No transactions found.",
+      "empty": "No transactions yet. Add your first one.",
+      "resetFilters": "Reset filters",
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "total": {
+        "income": "Income",
+        "expense": "Expenses",
+        "net": "Net"
+      }
+    },
+    "txModal": {
+      "createTitle": "New transaction",
+      "editTitle": "Edit transaction",
+      "type": "Transaction type",
+      "amount": "Amount",
+      "amountError": "Enter an amount greater than zero",
+      "category": "Category",
+      "date": "Date",
+      "note": "Comment",
+      "notePlaceholder": "Optional"
+    },
+    "csv": {
+      "date": "Date",
+      "type": "Type",
+      "category": "Category",
+      "amount": "Amount",
+      "currency": "Currency",
+      "note": "Comment"
+    },
+    "analytics": {
+      "month": "Month",
+      "income": "Income",
+      "expense": "Expenses",
+      "net": "Left this month",
+      "avgPerDay": "Average spend per day",
+      "expensesByCategory": "Expenses by category",
+      "noExpenses": "No expenses this month.",
+      "total": "Total",
+      "incomeVsExpense": "Income vs expenses",
+      "lastMonths": "Last 6 months",
+      "noData": "Not enough data for a chart.",
+      "operations": "Transactions: {{value}}",
+      "same": "same as last month",
+      "more": "{{value}} more than last month",
+      "less": "{{value}} less than last month"
+    },
+    "goals": {
+      "add": "New goal",
+      "createTitle": "New goal",
+      "editTitle": "Edit goal",
+      "name": "Goal name",
+      "namePlaceholder": "E.g. A laptop for studying",
+      "nameError": "Enter a goal name",
+      "target": "Target amount",
+      "saved": "Saved so far",
+      "deadline": "Deadline (optional)",
+      "empty": "No goals yet. Create your first savings goal.",
+      "reached": "Goal reached!",
+      "ofTarget": "of {{target}}",
+      "remaining": "{{value}} to go",
+      "overdue": "deadline passed",
+      "daysLeft": "{{value}} days left",
+      "perMonth": "To make it, save ≈ {{value}} per month",
+      "contribute": "Add funds",
+      "contributeTitle": "Add funds: {{name}}",
+      "contributeInfo": "{{saved}} saved of {{target}}.",
+      "createExpense": "Create an expense transaction",
+      "createExpenseHint": "The amount is deducted from your balance under “Savings”. If off, only the goal counter increases.",
+      "contributionNote": "Top-up for goal “{{name}}”",
+      "pace": "Own pace: save per month (optional)",
+      "perWeek": "Save per week",
+      "perMonthShort": "Save per month",
+      "shareOfIncome": "That is {{value}}% of your monthly recurring income",
+      "paceOk": "At {{pace}} per month you will reach the goal by {{date}}.",
+      "paceLate": "At {{pace}} per month you will reach the goal by {{date}}, after the deadline."
+    },
+    "subscriptions": {
+      "add": "Add subscription",
+      "createTitle": "New subscription",
+      "editTitle": "Edit subscription",
+      "name": "Name",
+      "namePlaceholder": "E.g. Music service",
+      "nameError": "Enter a subscription name",
+      "period": "Billing period",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "perMonth": "per month",
+      "perYear": "per year",
+      "nextDate": "Next charge date",
+      "nextCharge": "Charge",
+      "today": "today",
+      "tomorrow": "tomorrow",
+      "inDays": "in {{value}} days",
+      "overdue": "overdue by {{value}} days",
+      "markPaid": "Paid",
+      "paidNote": "Subscription “{{name}}”",
+      "empty": "No subscriptions yet. Add recurring payments so they count toward your daily limit.",
+      "stats": {
+        "monthlyTotal": "Per month",
+        "yearlyTotal": "Per year",
+        "count": "Subscriptions",
+        "dueSoon": "Due soon"
+      }
+    },
+    "demo": {
+      "notes": {
+        "support": "Support from parents",
+        "scholarship": "Scholarship",
+        "parttime": "Part-time job",
+        "rent": "Dormitory fee",
+        "groceries": "Groceries",
+        "cafe": "Cafe and canteen",
+        "transport": "Transit pass",
+        "cinema": "Movies and hanging out with friends",
+        "books": "Study materials",
+        "music": "Music subscription",
+        "pharmacy": "Pharmacy",
+        "clothes": "Clothes"
+      },
+      "goals": {
+        "laptop": "A laptop for studying",
+        "trip": "Trip home for the holidays"
+      },
+      "subs": {
+        "music": "Music service",
+        "cloud": "Cloud storage",
+        "mobile": "Mobile plan and internet",
+        "course": "Yearly access to online courses"
+      }
+    },
+    "fx": {
+      "title": "Exchange rates",
+      "network": "Market rate for {{date}}",
+      "estimate": "Estimated rate for {{date}} (not a market rate)",
+      "refresh": "Refresh",
+      "failed": "Could not load the market rate, so an estimated one is shown. It changes every day.",
+      "noDelta": "no data for yesterday",
+      "perDay": "per day",
+      "converter": "Converter",
+      "from": "From currency",
+      "to": "To currency",
+      "swap": "Swap",
+      "viewIn": "Also show in",
+      "viewOff": "— off",
+      "live": "Fetch the market rate once a day",
+      "inputCurrency": "Amount currency",
+      "byNetwork": "at the market rate",
+      "byEstimate": "at the estimated rate",
+      "original": "Entered as: {{value}}"
+    },
+    "history": {
+      "title": "Subscription payment history",
+      "add": "Add payment",
+      "addTitle": "Past payment",
+      "period": "Period",
+      "periods": {
+        "month": "Current month",
+        "prevMonth": "Previous month",
+        "days30": "Last 30 days",
+        "days90": "Last 90 days",
+        "all": "All time",
+        "custom": "Custom range"
+      },
+      "from": "from",
+      "to": "to",
+      "total": "Payments: {{value}}, total",
+      "empty": "No payments in the selected period.",
+      "fromOperations": "from transactions",
+      "removeBoth": "Delete entry and expense",
+      "alsoExpense": "Also record an expense in transactions",
+      "invalid": "Enter a name, an amount above zero and a date no later than today."
+    },
+    "income": {
+      "createTitle": "Recurring income",
+      "editTitle": "Edit income",
+      "name": "Name",
+      "weekly": "Weekly",
+      "nextDate": "Next payment date",
+      "invalid": "Enter an amount above zero and a date.",
+      "perMonth": "Average per month",
+      "expected": "Expected by month end",
+      "include": "Include expected income in the daily limit",
+      "includeHint": "The limit rises by income that has not arrived yet this month.",
+      "add": "Add income",
+      "empty": "Add a scholarship, part-time job or regular support — expected income can feed the limit.",
+      "late": "overdue by {{value}} d",
+      "receive": "Received"
+    },
+    "quick": {
+      "title": "Quick expense",
+      "placeholder": "Amount",
+      "add": "Add",
+      "added": "Expense added."
+    }
+  },
+  "files": {
+    "title": "Files & notes",
+    "subtitle": "Materials by semester and subject, class notes and a trash bin — all in one place.",
+    "tabs": {
+      "label": "Module sections",
+      "files": "Files",
+      "notes": "Notes",
+      "trash": "Trash"
+    },
+    "quick": {
+      "upload": "Upload file",
+      "newNote": "New note",
+      "newFolder": "New folder"
+    },
+    "storage": {
+      "title": "Storage used",
+      "used": "{{used}} of {{total}}",
+      "nearFull": "Storage is almost full. Delete unneeded files and empty the trash.",
+      "localHint": "Files are stored only in this browser and are never sent to a server.",
+      "browserHint": "The limit is set by the browser (free disk space). File contents stay on this device and are not synced."
+    },
+    "units": {
+      "b": "{{value}} B",
+      "kb": "{{value}} KB",
+      "mb": "{{value}} MB",
+      "gb": "{{value}} GB"
+    },
+    "tree": {
+      "title": "Folders",
+      "root": "All folders",
+      "breadcrumbs": "Folder path"
+    },
+    "folders": {
+      "title": "Subfolders",
+      "filesCount": "files: {{value}}",
+      "createStandard": "Create standard folders: Lectures, Practice, Labs"
+    },
+    "folderModal": {
+      "renameTitle": "Rename folder",
+      "create0": "New semester",
+      "create1": "New subject",
+      "create2": "New material type",
+      "create3": "New folder",
+      "name": "Folder name",
+      "placeholder0": "e.g. Semester 2",
+      "placeholder1": "e.g. Physics",
+      "placeholder2": "e.g. Seminars",
+      "placeholder3": "Folder name"
+    },
+    "types": {
+      "lectures": "Lectures",
+      "practice": "Practice",
+      "labs": "Labs"
+    },
+    "kinds": {
+      "image": "Images",
+      "pdf": "PDF",
+      "text": "Text",
+      "doc": "Documents",
+      "sheet": "Spreadsheets",
+      "slides": "Presentations",
+      "archive": "Archives",
+      "media": "Audio & video"
+    },
+    "upload": {
+      "uploading": "Uploading…",
+      "drop": "Drop files here",
+      "hint": "Maximum file size: {{limit}}",
+      "choose": "Choose files",
+      "progress": "Uploading {{index}} of {{total}}: “{{name}}” ({{size}})…"
+    },
+    "errors": {
+      "title": "Files not uploaded: {{value}}",
+      "blocked": "“{{name}}”: {{ext}} files are blocked for security reasons.",
+      "unsupported": "“{{name}}”: the {{ext}} format is not supported.",
+      "empty": "“{{name}}”: the file is empty.",
+      "tooLarge": "“{{name}}”: the file is larger than {{limit}}.",
+      "quota": "“{{name}}”: not enough storage space (limit {{limit}}).",
+      "mismatch": "“{{name}}”: the content does not match the {{ext}} extension.",
+      "saveFailed": "“{{name}}”: the file could not be saved in the browser.",
+      "extChange": "The file extension cannot be changed.",
+      "nameEmpty": "Enter a name.",
+      "folderNameEmpty": "Enter a folder name.",
+      "browserQuota": "“{{name}}”: the browser reports not enough free space for this file. Free up disk space or delete unneeded files.",
+      "browserQuotaWrite": "“{{name}}”: the browser refused to write the file — out of space. Partially written data was removed.",
+      "noIdb": "“{{name}}”: browser storage is unavailable (private mode or storage is blocked)."
+    },
+    "search": {
+      "placeholder": "Search by name and tags",
+      "kindFilter": "File type",
+      "allKinds": "All types",
+      "tagFilter": "Tag",
+      "allTags": "All tags",
+      "reset": "Reset"
+    },
+    "list": {
+      "noResults": "Nothing found. Change the query or filters.",
+      "noFilesHere": "No files in this folder yet.",
+      "empty": "No files yet. Upload the first one — drop it into the area above."
+    },
+    "actions": {
+      "newFolder": "Folder",
+      "rename": "Rename",
+      "toTrash": "Move to trash",
+      "download": "Download",
+      "preview": "Open"
+    },
+    "notices": {
+      "uploaded": "Files uploaded: {{value}}",
+      "folderCreated": "Folder “{{name}}” created",
+      "movedToTrash": "Moved to trash",
+      "renamed": "Renamed",
+      "restored": "Restored",
+      "deletedForever": "Deleted permanently",
+      "trashEmptied": "Trash emptied"
+    },
+    "preview": {
+      "loadError": "Could not open the file.",
+      "pdfFallback": "Your browser can't display PDFs. Download the file to open it.",
+      "truncated": "Only the beginning of the file is shown. Download it to see everything.",
+      "unavailable": "Preview is not available for this format. Download the file.",
+      "tooBig": "This file is too large to preview in the browser — download it instead."
+    },
+    "tags": {
+      "title": "Tags",
+      "placeholder": "Add a tag and press Enter",
+      "remove": "Remove tag {{tag}}"
+    },
+    "notes": {
+      "untitled": "Untitled",
+      "noText": "No text",
+      "list": "Notes list",
+      "editor": "Note editor",
+      "new": "New note",
+      "search": "Search notes",
+      "empty": "No notes yet. Create the first one.",
+      "noResults": "Nothing found.",
+      "selectHint": "Select a note on the left or create a new one.",
+      "back": "Back to list",
+      "mode": "Editor mode",
+      "edit": "Editor",
+      "preview": "Preview",
+      "export": "Download .md",
+      "titlePlaceholder": "Title",
+      "titleLabel": "Note title",
+      "folder": "Folder",
+      "noFolder": "No folder",
+      "saving": "Saving…",
+      "saved": "Saved at {{time}}",
+      "toolbar": "Formatting",
+      "bodyPlaceholder": "Write in Markdown: **bold**, # heading, - list…",
+      "bodyLabel": "Note text",
+      "emptyPreview": "Nothing to show yet.",
+      "task": "Task",
+      "tools": {
+        "bold": "Bold (Ctrl+B)",
+        "italic": "Italic (Ctrl+I)",
+        "heading": "Heading",
+        "list": "List",
+        "checklist": "Checklist",
+        "quote": "Quote",
+        "code": "Code"
+      },
+      "placeholders": {
+        "bold": "bold text",
+        "italic": "italic",
+        "heading": "Heading",
+        "list": "List item",
+        "checklist": "Task",
+        "quote": "Quote",
+        "code": "code"
+      },
+      "pin": "Pin note",
+      "unpin": "Unpin note",
+      "pinned": "Pinned"
+    },
+    "trash": {
+      "info": "Items stay in the trash for {{days}} days, then are deleted automatically.",
+      "empty": "Empty trash",
+      "confirmEmpty": "Yes, empty",
+      "isEmpty": "The trash is empty.",
+      "folderContents": "files: {{files}}, folders: {{folders}}",
+      "note": "Note",
+      "kind": {
+        "folder": "Folder",
+        "file": "File",
+        "note": "Note"
+      },
+      "deletedOn": "Deleted {{date}}",
+      "daysLeft": "days left: {{value}}",
+      "restore": "Restore",
+      "deleteForever": "Delete forever",
+      "confirmDelete": "Yes, delete"
+    },
+    "demo": {
+      "semester": "Semester 1",
+      "subject1": "Mathematics",
+      "subject2": "Programming",
+      "note1": {
+        "title": "Limits cheat sheet",
+        "tag1": "math",
+        "tag2": "exam",
+        "body": "# Limits\n\nMain techniques for the exam:\n\n- **Substitution** — if the function is continuous\n- *Factoring* for the 0/0 form\n- L'Hôpital's rule\n\n> First notable limit: sin(x)/x → 1\n\n- [ ] Solve 5 practice problems\n- [x] Learn the table of equivalents"
+      },
+      "note2": {
+        "title": "Project ideas",
+        "tag1": "project",
+        "body": "## Ideas\n\n1. Study task tracker\n2. Timetable bot\n3. Resume builder\n\nStack: `React` + `Vite`.\n\n- [ ] Pick an idea\n- [ ] Write a plan"
+      },
+      "note3": {
+        "title": "Git basics",
+        "tag1": "programming",
+        "tag2": "git",
+        "body": "# Git: core commands\n\n```\ngit init\ngit add .\ngit commit -m \"first commit\"\n```\n\n- **commit** records changes\n- **branch** creates a branch\n\n- [ ] Create a GitHub repository"
+      }
+    },
+    "convert": {
+      "open": "Change format",
+      "title": "Change file format",
+      "popular": "Suggested formats",
+      "custom": "Or enter any extension",
+      "customPlaceholder": "e.g. jpg",
+      "onlyRename": "Only rename the extension, do not convert",
+      "badgeReal": "real conversion",
+      "badgeRename": "extension change only",
+      "realNote": "The file is converted right in your browser and is not uploaded anywhere. The original stays untouched if you save the result as a copy.",
+      "relabelNote": "Heads up: the browser cannot turn {{from}} into {{to}}. Only the file name changes; the content stays the same, so apps may fail to open it.",
+      "ack": "I understand: the content will not change, this is only a new extension",
+      "same": "Choose an extension different from the current one.",
+      "downloadOnly": "Download the result",
+      "working": "Converting…",
+      "download": "Download",
+      "saveCopy": "Save as a copy",
+      "replace": "Rename the file",
+      "relabeled": "Extension changed: {{name}}. The content is unchanged.",
+      "downloaded": "Downloaded: {{name}}",
+      "saved": "Saved as a new file: {{name}}",
+      "invalid": {
+        "empty": "Enter an extension.",
+        "invalid": "Extension {{ext}} is not valid: letters and digits only, up to 12 characters.",
+        "blocked": "Extension {{ext}} is blocked: it is used to disguise executable files.",
+        "markup": "Extension {{ext}} can only be chosen for a real conversion (for example from Markdown)."
+      },
+      "errors": {
+        "generic": "The operation failed.",
+        "tooLargeToConvert": "The file is larger than {{limit}} — too big for a real conversion. You can only change the extension.",
+        "decodeFailed": "The browser could not read the image.",
+        "imageTooBig": "The image is too large (over 100 megapixels).",
+        "canvasFailed": "Not enough memory to process the image.",
+        "encoderUnsupported": "Your browser cannot save in this format.",
+        "badJson": "The file is not valid JSON.",
+        "badJsonShape": "This JSON cannot be shown as a table: a list of objects is needed.",
+        "badDocument": "Could not read the document — it is damaged or in another format.",
+        "badArchive": "Could not unpack the archive.",
+        "noConverter": "There is no real conversion for this pair of formats.",
+        "notStorable": "The result cannot be saved: the storage does not support this format.",
+        "browserQuotaWrite": "The browser ran out of space for the result.",
+        "saveFailed": "Could not save the result.",
+        "blocked": "This extension is blocked.",
+        "invalid": "Invalid extension.",
+        "empty": "Enter an extension.",
+        "markup": "This extension is only available for real conversions.",
+        "noIdb": "Browser storage is unavailable.",
+        "extChange": "You cannot change the file extension."
+      }
+    },
+    "links": {
+      "title": "Links",
+      "subject": "Subject",
+      "task": "Task",
+      "class": "Class",
+      "none": "— none —",
+      "missing": "(deleted item)",
+      "taskShort": "Task",
+      "classShort": "Class",
+      "open": {
+        "subject": "Open subject in Study",
+        "task": "Open task on the board",
+        "class": "Open schedule"
+      },
+      "filterSubject": "Filter by subject",
+      "allSubjects": "All subjects"
+    },
+    "templates": {
+      "title": "New note",
+      "create": "Create",
+      "noSubject": "Subject",
+      "blank": {
+        "name": "Blank note",
+        "desc": "A clean page with no template."
+      },
+      "lecture": {
+        "name": "Lecture notes",
+        "desc": "Topic, key terms, questions, summary.",
+        "title": "Notes: {{subject}} — {{date}}",
+        "tag": "lecture",
+        "body": "# {{subject}} — {{date}}\n\n{{cls}}\n\n## Topic\n\n\n## Key terms\n- \n\n## Notes\n\n\n## Questions for the teacher\n- [ ] \n\n## Summary\n"
+      },
+      "cheat": {
+        "name": "Exam cheat sheet",
+        "desc": "Formulas, definitions, common mistakes.",
+        "title": "Cheat sheet: {{subject}}",
+        "tag": "exam",
+        "body": "# Cheat sheet: {{subject}}\n\n## Formulas\n- \n\n## Definitions\n- \n\n## Common mistakes\n- \n\n## Review the day before\n- [ ] \n"
+      },
+      "project": {
+        "name": "Project / lab plan",
+        "desc": "Goal, steps, deadlines, result.",
+        "title": "Plan: {{subject}}",
+        "tag": "project",
+        "body": "# Plan: {{subject}}\n\n{{task}}\n\n## Goal\n\n\n## Steps\n- [ ] \n- [ ] \n- [ ] \n\n## Deadlines\n\n\n## Resources and links\n- \n\n## Result\n"
+      }
+    }
+  },
+  "career": {
+    "title": "Career & portfolio",
+    "subtitle": "Build your resume, bring in study projects and track internship applications.",
+    "tabs": {
+      "label": "Module sections",
+      "resume": "Resume builder",
+      "applications": "Applications tracker",
+      "certificates": "Certificates"
+    },
+    "preview": {
+      "label": "Resume preview",
+      "about": "About me",
+      "education": "Education",
+      "experience": "Experience",
+      "projects": "Projects",
+      "skills": "Skills",
+      "languages": "Languages",
+      "present": "present",
+      "namePlaceholder": "Your name",
+      "certificates": "Certificates"
+    },
+    "levels": {
+      "native": "Native",
+      "c2": "C2 — proficient",
+      "c1": "C1 — advanced",
+      "b2": "B2 — upper intermediate",
+      "b1": "B1 — intermediate",
+      "a2": "A2 — elementary",
+      "a1": "A1 — beginner"
+    },
+    "statuses": {
+      "applied": "Applied",
+      "test": "Test task",
+      "interview": "Interview",
+      "offer": "Offer",
+      "rejected": "Rejected"
+    },
+    "builder": {
+      "viewSwitch": "View mode",
+      "view": {
+        "edit": "Editor",
+        "preview": "Preview"
+      },
+      "downloadPdf": "Download PDF",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "remove": "Remove",
+      "add": "Add",
+      "emptyList": "Nothing here yet. Press “Add”.",
+      "importFromStudy": "Import from Study",
+      "fromStudy": "Imported from the Study module.",
+      "skillsPlaceholder": "Skill and Enter, e.g. React",
+      "skillsHint": "Up to {{value}} skills. Enter or comma adds a skill.",
+      "removeSkill": "Remove skill {{tag}}",
+      "previewHint": "The A4 sheet updates instantly. In the print dialog choose “Save as PDF”."
+    },
+    "completeness": {
+      "title": "Resume completeness",
+      "checks": {
+        "contacts": "Contacts",
+        "about": "About me",
+        "education": "Education",
+        "skills": "Skills",
+        "projects": "Projects"
+      },
+      "tips": {
+        "contacts": "add your name, email and phone",
+        "about": "write about yourself (40+ characters)",
+        "education": "add your education",
+        "skills": "add at least 3 skills",
+        "projects": "add a project"
+      },
+      "complete": "Your resume is complete — you can download the PDF.",
+      "missing": "Still missing: {{items}}."
+    },
+    "settings": {
+      "title": "Appearance",
+      "template": "Template",
+      "templates": {
+        "classic": "Classic",
+        "modern": "Modern"
+      },
+      "templateHints": {
+        "classic": "Two columns, strict style",
+        "modern": "Single column, minimal"
+      },
+      "accent": "Accent colour"
+    },
+    "sections": {
+      "personal": "Personal details",
+      "education": "Education",
+      "educationItem": "Institution",
+      "experience": "Work & internship experience",
+      "experienceItem": "Position",
+      "projects": "Projects",
+      "projectsItem": "Project",
+      "skills": "Skills",
+      "languages": "Languages",
+      "certificates": "Certificates"
+    },
+    "fields": {
+      "fullName": "Full name",
+      "position": "Target position",
+      "city": "City",
+      "phone": "Phone",
+      "email": "Email",
+      "about": "About me",
+      "school": "Institution",
+      "degree": "Major / degree",
+      "start": "Start",
+      "end": "End",
+      "endHint": "empty — present",
+      "description": "Description",
+      "company": "Company",
+      "role": "Role",
+      "projectTitle": "Project title",
+      "subject": "Subject",
+      "link": "Link",
+      "language": "Language",
+      "level": "Level"
+    },
+    "errors": {
+      "badUrl": "Only http:// and https:// links are allowed",
+      "badEmail": "Check the email address",
+      "companyRequired": "Enter the company",
+      "positionRequired": "Enter the position"
+    },
+    "notices": {
+      "imported": "Projects added to the resume: {{value}}"
+    },
+    "import": {
+      "title": "Import projects from Study",
+      "submit": "Import ({{value}})",
+      "emptyTitle": "No projects to import",
+      "emptyHint": "In the Study module finish a task and press “To portfolio”. Projects that are already imported are not shown here.",
+      "hint": "Study tasks marked “in portfolio”. Title, description and subject will be copied into the resume.",
+      "untitled": "Untitled"
+    },
+    "apps": {
+      "addTitle": "New application",
+      "editTitle": "Edit application",
+      "confirmDelete": "Yes, delete",
+      "delete": "Delete",
+      "company": "Company",
+      "position": "Position",
+      "link": "Job posting link",
+      "salary": "Salary / terms",
+      "date": "Application date",
+      "status": "Status",
+      "notes": "Notes",
+      "search": "Search by company and position",
+      "add": "Add application",
+      "filter": "Filter by status",
+      "all": "All",
+      "empty": "No applications yet. Add the first one.",
+      "noResults": "Nothing found. Change the filter or query.",
+      "edit": "Edit",
+      "openLink": "Job posting",
+      "testLink": "Test assignment link",
+      "testDeadline": "Test deadline",
+      "openTest": "Test assignment",
+      "interviewNotes": "Interview notes",
+      "deadlineBadge": "Test due {{date}}",
+      "overdue": "overdue",
+      "onlyActive": "Active only",
+      "stages": {
+        "title": "Application stages",
+        "empty": "Stages appear when the status changes.",
+        "add": "Add stage",
+        "note": "Stage note"
+      },
+      "sort": {
+        "label": "Sort",
+        "date": "By application date",
+        "company": "By company",
+        "deadline": "By test deadline"
+      },
+      "view": {
+        "label": "View",
+        "grid": "List",
+        "board": "Board"
+      },
+      "stats": {
+        "active": "Active",
+        "interviews": "Interviews",
+        "offers": "Offers",
+        "deadlines": "Tests with deadline"
+      }
+    },
+    "demo": {
+      "fullName": "Alikhan Serikov",
+      "position": "Junior Frontend Developer",
+      "city": "Almaty, Kazakhstan",
+      "about": "Third-year Information Systems student. I build study web projects with React, care about usable interfaces and am looking for an internship.",
+      "edu": {
+        "school": "Al-Farabi Kazakh National University",
+        "degree": "Bachelor, Information Systems",
+        "description": "GPA 3.4."
+      },
+      "exp": {
+        "company": "Digital Studio",
+        "role": "Developer Intern",
+        "description": "Built pages with React and Tailwind CSS, fixed UI bugs and took part in code reviews."
+      },
+      "project": {
+        "title": "StudentOS — a student workspace",
+        "description": "A React SPA with a task kanban, finance tracking, a file hub and a resume builder. Three languages, light and dark themes."
+      },
+      "skills": "JavaScript|React|Tailwind CSS|Git|HTML & CSS|SQL",
+      "lang1": "Russian",
+      "lang2": "English",
+      "app1": {
+        "company": "Tech Nova",
+        "position": "Frontend Intern",
+        "salary": "250,000 ₸ per month",
+        "notes": "Interview on Thursday — prepare a talk about StudentOS."
+      },
+      "app2": {
+        "company": "DataBridge",
+        "position": "Data Analyst Intern",
+        "salary": "Paid internship",
+        "notes": "SQL test task, due in 3 days."
+      },
+      "app3": {
+        "company": "Pixel Studio",
+        "position": "UI Developer (placement)",
+        "salary": "Negotiable",
+        "notes": "Sent the resume and a GitHub link."
+      }
+    },
+    "certs": {
+      "hint": "Keep certificates and diplomas with their files (any format). Files stay on this device, details are synced.",
+      "add": "Add certificate",
+      "addTitle": "New certificate",
+      "editTitle": "Certificate",
+      "empty": "No certificates yet. Add the first one — you can attach a file in any format.",
+      "title": "Title",
+      "issuer": "Issuing organization",
+      "date": "Year or date",
+      "number": "Number",
+      "link": "Verification link",
+      "file": "File",
+      "attach": "Attach a file",
+      "replaceFile": "Replace file",
+      "removeFile": "Remove file",
+      "fileHint": "Any format, up to {{limit}}. The file is stored only in this browser.",
+      "download": "Download",
+      "open": "Open",
+      "saving": "Saving…",
+      "manage": "Manage",
+      "builderEmpty": "Add certificates in the “Certificates” tab and you can include them in the resume.",
+      "inResume": "In resume",
+      "notInResume": "Not in resume",
+      "otherDevice": "The file is stored on another device or was removed from this browser — it is not here.",
+      "errors": {
+        "titleRequired": "Enter the certificate title.",
+        "tooLarge": "The file is larger than {{limit}}.",
+        "saveFailed": "Could not save the file: the browser may be out of space.",
+        "readFailed": "Could not read the file from browser storage."
+      }
+    },
+    "export": {
+      "title": "PDF export",
+      "projects": "Include projects",
+      "certificates": "Include certificates",
+      "tip": "In the print dialog choose “Save as PDF”, A4, and turn off “Headers and footers”. Menus and buttons are not included.",
+      "fileSuffix": "Resume"
+    }
+  },
+  "dashboard": {
+    "greeting": {
+      "night": "Good night!",
+      "morning": "Good morning!",
+      "day": "Good afternoon!",
+      "evening": "Good evening!"
+    },
+    "weekdays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "months": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "untitled": "Untitled",
+    "actions": {
+      "label": "Quick actions",
+      "task": "+ New task",
+      "transaction": "+ Transaction",
+      "file": "+ File / Note",
+      "resume": "Resume builder"
+    },
+    "deadlines": {
+      "title": "Upcoming deadlines",
+      "open": "All tasks",
+      "empty": "All tasks are done — no deadlines.",
+      "noDeadline": "no deadline",
+      "overdue": "overdue by {{value}} d",
+      "today": "today",
+      "tomorrow": "tomorrow",
+      "inDays": "in {{value}} d",
+      "more": "More unfinished tasks: {{value}}"
+    },
+    "finance": {
+      "title": "Finance",
+      "open": "Open finance",
+      "balance": "Balance",
+      "dailyLimit": "Daily limit",
+      "noLimit": "No limit",
+      "spent": "Month spend",
+      "negative": "Mandatory payments exceed your balance — there is no safe daily limit.",
+      "goalOf": "{{saved}} of {{target}}",
+      "noGoals": "No goals yet. Create a savings goal in the Finance module."
+    },
+    "files": {
+      "title": "Recent files & notes",
+      "open": "All files",
+      "empty": "No files or notes yet.",
+      "root": "Root"
+    },
+    "career": {
+      "title": "Career focus",
+      "resume": "Resume completeness",
+      "resumeDone": "Your resume is complete.",
+      "resumeMissing": "Missing: {{items}}.",
+      "activeApps": "Active applications",
+      "focusWeek": "Focus this week",
+      "sessions": "Pomodoro sessions: {{value}}",
+      "openResume": "Open resume",
+      "openStudy": "Go to timer"
+    },
+    "greetingNamed": {
+      "night": "Good night, {{name}}!",
+      "morning": "Good morning, {{name}}!",
+      "day": "Good afternoon, {{name}}!",
+      "evening": "Good evening, {{name}}!"
+    },
+    "addName": "Add your name in account settings",
+    "urgent": {
+      "title": "Urgent now",
+      "empty": "Nothing urgent right now.",
+      "deadline": "Deadline",
+      "payment": "Payment",
+      "overdue": "{{value}} d overdue",
+      "today": "today",
+      "tomorrow": "tomorrow",
+      "inDays": "in {{value}} d",
+      "noFunds": "No spare money left",
+      "limitExceeded": "Daily limit exceeded",
+      "limitClose": "Close to the daily limit",
+      "spentOf": "Spent {{spent}} today; the limit at the start of the day was {{limit}}",
+      "more": "{{value}} more"
+    },
+    "focus": {
+      "title": "Today’s focus",
+      "progress": "Focus time today",
+      "start": "Start focus · {{value}} min",
+      "resume": "Resume · {{time}}",
+      "openTimer": "Open timer · {{time}}",
+      "today": "Plan for today",
+      "next": "Up next",
+      "empty": "No open tasks. Add one in Study.",
+      "startTask": "Start focus on “{{title}}”"
+    }
+  },
+  "search": {
+    "title": "Global search",
+    "placeholder": "Search tasks, notes, files, transactions, applications…",
+    "results": "Search results",
+    "pages": "Go to section",
+    "empty": "Nothing found for “{{query}}”.",
+    "types": {
+      "task": "Task",
+      "note": "Note",
+      "file": "File",
+      "transaction": "Transaction",
+      "goal": "Goal",
+      "subscription": "Subscription",
+      "application": "Application"
+    },
+    "hintNavigate": "navigate",
+    "hintOpen": "open",
+    "hintClose": "close"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "open": "Open notifications",
+    "openWithCount": "Notifications: {{value}} unread",
+    "markAll": "Mark all read",
+    "empty": "No current reminders.",
+    "unread": "Unread",
+    "meta": {
+      "taskOverdue": "Deadline overdue by {{value}} d",
+      "taskToday": "Deadline today",
+      "taskTomorrow": "Deadline tomorrow",
+      "subOverdue": "Payment overdue by {{value}} d",
+      "subToday": "Charged today",
+      "subSoon": "Charged in {{value}} d"
+    }
+  },
+  "backup": {
+    "menu": "Backup",
+    "title": "Data backup",
+    "intro": "StudentOS data lives only in this browser. Save a backup to move it to another device or restore it after clearing.",
+    "exportTitle": "Export",
+    "includeFiles": "Include file contents",
+    "includeFilesHint": "Without this the backup has no uploaded files themselves and the JSON is smaller.",
+    "export": "Download JSON",
+    "exported": "Backup downloaded.",
+    "importTitle": "Import",
+    "importHint": "Choose a studentos-backup-….json file. A summary is shown before anything is restored.",
+    "choose": "Choose file",
+    "createdAt": "Created {{date}}",
+    "counts": {
+      "tasks": "Tasks",
+      "notes": "Notes",
+      "files": "Files",
+      "transactions": "Transactions",
+      "applications": "Applications"
+    },
+    "noFileData": "Files without contents in this backup: {{value}}. They will not be restored.",
+    "warning": "Your current data will be fully replaced with the backup. Theme and language stay as they are.",
+    "restore": "Restore",
+    "restored": "Data restored from the backup.",
+    "restoredPartial": "Data restored. Files skipped because they had no contents: {{value}}.",
+    "errors": {
+      "exportFailed": "Could not create the backup.",
+      "restoreFailed": "Could not restore the data (storage may be full). Your previous data was kept.",
+      "tooLarge": "The file is too large to be a backup.",
+      "notJson": "The file is damaged or is not JSON.",
+      "notBackup": "This is not a StudentOS backup.",
+      "schema": "Backup version ({{value}}) is not supported by this version of the app.",
+      "structure": "Invalid data structure in “{{key}}”. Nothing was changed.",
+      "empty": "The backup contains no StudentOS data."
+    },
+    "exportedSkipped": "Backup saved. Files over 20 MB were left out ({{value}}) — they stay on this device."
+  },
+  "shortcuts": {
+    "menu": "Keyboard shortcuts",
+    "title": "Keyboard shortcuts",
+    "hint": "Single keys are ignored while you type in a field or a dialog is open. Letters are read from the physical key, so they work in any keyboard layout.",
+    "groups": {
+      "general": "General",
+      "navigation": "Go to section",
+      "actions": "Actions"
+    },
+    "items": {
+      "search": "Global search",
+      "help": "Shortcut list",
+      "theme": "Toggle theme",
+      "backup": "Backup",
+      "close": "Close a dialog or panel",
+      "new": "New item in the section: task, note, transaction or application"
+    }
+  },
+  "account": {
+    "title": "Account and settings",
+    "menu": "Account",
+    "profile": "Profile",
+    "cloud": "Sign-in and cloud sync",
+    "saveProfile": "Save profile",
+    "profileSaved": "Profile saved",
+    "fields": {
+      "name": "Name",
+      "university": "University",
+      "group": "Group",
+      "goal": "Goal or status",
+      "focusGoal": "Daily focus goal, min",
+      "email": "Email",
+      "password": "Password"
+    },
+    "authMode": "Sign in or register",
+    "login": "Sign in",
+    "register": "Register",
+    "signIn": "Sign in",
+    "createAccount": "Create account",
+    "forgot": "Forgot password?",
+    "resetSent": "If that account exists, a password reset email has been sent.",
+    "or": "or",
+    "google": "Continue with Google",
+    "guestHint": "Without signing in, data stays in this browser only. Sign in to keep it in the cloud.",
+    "notConfigured": "Local mode: Firebase is not configured",
+    "notConfiguredHint": "Everything works and is saved in this browser. To enable sign-in and cloud, add your project keys and restart the app.",
+    "initError": "Could not connect to Firebase. Check your network and the keys in .env.",
+    "retry": "Retry",
+    "method": "Sign-in method",
+    "providers": {
+      "google": "Google",
+      "password": "Email and password"
+    },
+    "syncNow": "Sync now",
+    "lastSync": "Saved at {{time}}",
+    "filesLocal": "Uploaded files and their list stay on this device. Folders and notes are synced.",
+    "removeData": "Remove data from this device",
+    "removeDataHint": "For shared computers. Uploaded files are deleted for good: they are not in the cloud.",
+    "signOut": "Sign out",
+    "sync": {
+      "local": "This device only",
+      "syncing": "Syncing…",
+      "saved": "Saved",
+      "offline": "Offline",
+      "error": "Sync error",
+      "choice": "Your choice needed"
+    },
+    "syncErrors": {
+      "permission": "Access denied. Check that the Firestore rules are deployed.",
+      "read": "Could not read data from the cloud.",
+      "write": "Could not save to the cloud. Press “Sync now”.",
+      "tooLarge": "One section is too large for the cloud (about 1 MB). The data stays on this device.",
+      "storage": "Browser storage is full."
+    },
+    "errors": {
+      "required": "Enter your email and password.",
+      "wrongCredentials": "Wrong email or password.",
+      "invalidEmail": "Enter a valid email.",
+      "emailInUse": "This email is already registered. Sign in instead.",
+      "weakPassword": "Weak password: use at least 6 characters.",
+      "tooMany": "Too many attempts. Wait a moment.",
+      "network": "No connection to the server.",
+      "popupClosed": "The sign-in window was closed.",
+      "domain": "This domain is not authorised in Firebase Auth settings.",
+      "disabled": "This sign-in method is disabled in Firebase.",
+      "userDisabled": "This account is disabled.",
+      "otherMethod": "This email uses a different sign-in method.",
+      "unknown": "Something went wrong. Try again.",
+      "signOut": "Not every change is saved to the cloud, so nothing was removed. Check your connection or untick the box."
+    },
+    "choice": {
+      "title": "Which data should we keep?",
+      "intro": "The data on this device differs from the data in your account.",
+      "otherOwner": "This device still holds data from another account.",
+      "cloud": "Use account data",
+      "cloudHint": "Device data is replaced by cloud data. Uploaded files stay.",
+      "cloudEmptyHint": "The account is empty: start fresh. Uploaded files stay.",
+      "local": "Use this device’s data",
+      "localHint": "Device data overwrites what is in the account.",
+      "merge": "Merge both",
+      "mergeHint": "Keep records from both. The cloud version wins on conflicts; demo records may appear twice.",
+      "backup": "Download a backup first",
+      "cancel": "Cancel and sign out"
+    }
+  }
+}
